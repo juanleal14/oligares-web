@@ -23,9 +23,9 @@ function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 }
 
 const stats = [
-  { value: 2018, suffix: '', label: 'Año de fundación' },
-  { value: 120, suffix: 'ha', label: 'Hectáreas de olivar' },
-  { value: 6, suffix: '', label: 'Variedades cultivadas' },
+  { value: 1942, suffix: '', label: 'Año de fundación Primera Almazara' },
+  { value: +420, suffix: 'ha', label: 'Hectáreas de olivar' },
+  { value: 5, suffix: '', label: 'Almazaras en Colaboración' },
 ]
 
 export default function BrandIntro() {

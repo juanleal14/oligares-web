@@ -6,6 +6,12 @@ import FadeIn from '@/components/ui/FadeIn'
 const varieties = [
   {
     name: 'Picual',
+    tagline: 'Suavidad y Equilibrio',
+    description: 'La variedad más plantada de España. Frutado equilibrado, con notas de tomate, hierba fresca y un picante elegante que persiste en el paladar. Alta en polifenoles, de extraordinaria estabilidad.',
+    aroma: ['Tomate verde', 'Hierba fresca', 'Almendra'],
+  },
+  {
+    name: 'Picual sin filtrar',
     tagline: 'Intensidad y carácter',
     description: 'La variedad más plantada de España. Frutado intenso, con notas de tomate, hierba fresca y un picante elegante que persiste en el paladar. Alta en polifenoles, de extraordinaria estabilidad.',
     aroma: ['Tomate verde', 'Hierba fresca', 'Almendra'],
@@ -16,12 +22,7 @@ const varieties = [
     description: 'Variedad autóctona y casi desconocida fuera de Almería. Suave, aromática, con notas florales y almendradas que la hacen única. Una joya del olivar andaluz que cultivamos con especial esmero.',
     aroma: ['Flor de azahar', 'Almendra dulce', 'Manzana'],
   },
-  {
-    name: 'Arbequina',
-    tagline: 'Suavidad y equilibrio',
-    description: 'La variedad favorita para quienes se inician en el mundo del AOVE. Frutado suave, notas de almendra y manzana, con un amargor y picante muy ligeros. Perfecta para ensaladas y postres.',
-    aroma: ['Manzana madura', 'Plátano', 'Hierba dulce'],
-  },
+  
 ]
 
 export default function Varieties() {
@@ -31,7 +32,7 @@ export default function Varieties() {
     <section className="pt-16 pb-16 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
         <FadeIn>
-          <p className="text-[#a3af74] text-xs tracking-[0.4em] uppercase mb-4 text-center">Nuestras variedades</p>
+          <p className="text-[#a3af74] text-xs tracking-[0.4em] uppercase mb-4 text-center">Nuestras Cosechas Tempranas</p>
           <h2 className="font-serif text-4xl md:text-5xl text-[#1C1C1A] text-center mb-20">
             Tres aceites, tres personalidades
           </h2>

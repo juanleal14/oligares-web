@@ -6,17 +6,8 @@ import Link from 'next/link'
 
 export default function Hero() {
   const titleRef = useRef<HTMLHeadingElement>(null)
-  const bgRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    // Parallax on scroll
-    const onScroll = () => {
-      if (bgRef.current) {
-        bgRef.current.style.transform = `translateY(${window.scrollY * 0.4}px)`
-      }
-    }
-    window.addEventListener('scroll', onScroll)
-
     // Animate title words
     if (titleRef.current) {
       const words = titleRef.current.querySelectorAll('.word')
@@ -25,8 +16,6 @@ export default function Hero() {
         { opacity: 1, y: 0, rotateX: 0, duration: 1.2, stagger: 0.15, ease: 'power4.out', delay: 0.3 }
       )
     }
-
-    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   const words = ['Descubre', 'nuestro', 'AOVE.']
@@ -34,7 +23,7 @@ export default function Hero() {
   return (
     <section className="relative h-screen overflow-hidden flex items-center justify-center">
       {/* Background */}
-      <div ref={bgRef} className="absolute inset-0 scale-110">
+      <div className="absolute inset-0 scale-110">
         <div
           className="absolute inset-0 bg-cover bg-center hero-kenburns"
           style={{

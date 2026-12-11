@@ -4,7 +4,7 @@ const steps = [
   {
     number: '01',
     title: 'Cultivo ecológico',
-    description: 'Nuestros olivos crecen en suelos vírgenes de Almería, sin pesticidas ni fertilizantes químicos. Respetamos el ciclo natural de la tierra para obtener frutos de excepcional calidad.',
+    description: 'Nuestros olivos crecen en suelos vírgenes de Jaén, Huelva y Cuenca, sin pesticidas ni fertilizantes químicos. Respetamos el ciclo natural de la tierra para obtener frutos de excepcional calidad.',
   },
   {
     number: '02',
