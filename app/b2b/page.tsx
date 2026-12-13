@@ -9,7 +9,7 @@ const envases = [
     name: 'Garrafas',
     description: 'Envase más adecuado para mayores cantidades de aceite. Su diseño facilita el manejo y la dosificación, lo que la convierte en una opción práctica tanto para uso doméstico como para restauración o industria.',
     sizes: ['3L', '5L'],
-    image: '/images/garrafa-b2b.jpg',
+    image: '/images/Garrafa_blanca.jpeg',
   },
   {
     id: 'botella-vidrio',
@@ -90,8 +90,13 @@ export default function B2BPage() {
             >
               <div className="relative h-[500px] overflow-hidden">
                 <div
-                  className={`absolute inset-0 bg-center ${envases[active].id === 'garrafa' ? 'bg-contain bg-no-repeat' : 'bg-cover'}`}
-                  style={{ backgroundImage: `url('${envases[active].image}')` }}
+                  className={`absolute inset-0 bg-center bg-no-repeat ${
+                    envases[active].id === 'garrafa' ? 'bg-contain' : envases[active].id === 'estuche' ? '' : 'bg-cover'
+                  }`}
+                  style={{
+                    backgroundImage: `url('${envases[active].image}')`,
+                    backgroundSize: envases[active].id === 'estuche' ? '55%' : undefined,
+                  }}
                 />
               </div>
               <div>

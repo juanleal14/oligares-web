@@ -3,8 +3,9 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, ShoppingBag } from 'lucide-react'
 import Image from 'next/image'
+import { useCart } from '@/components/cart/CartContext'
 
 const links = [
   { href: '/', label: 'Inicio' },
@@ -17,6 +18,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const pathname = usePathname()
+  const { count, openCart } = useCart()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60)
@@ -56,10 +58,21 @@ export default function Navbar() {
             ))}
           </ul>
 
-          {/* Mobile toggle */}
-          <button className="md:hidden text-white" onClick={() => setOpen(v => !v)}>
-            {open ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          <div className="flex items-center gap-5">
+            <button className="relative text-white" onClick={openCart} aria-label="Ver carrito">
+              <ShoppingBag size={22} />
+              {count > 0 && (
+                <span className="absolute -top-2 -right-2 w-4 h-4 flex items-center justify-center rounded-full bg-[#1C1C1A] text-white text-[10px] leading-none">
+                  {count}
+                </span>
+              )}
+            </button>
+
+            {/* Mobile toggle */}
+            <button className="md:hidden text-white" onClick={() => setOpen(v => !v)}>
+              {open ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </motion.nav>
 

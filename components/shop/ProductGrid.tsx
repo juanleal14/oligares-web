@@ -5,7 +5,7 @@ import ProductCard from './ProductCard'
 
 export default function ProductGrid() {
   return (
-    <motion.div layout className="grid sm:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
+    <motion.div layout className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
       {products.map((product, i) => (
         <motion.div
           key={product.id}

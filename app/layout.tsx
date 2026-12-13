@@ -4,6 +4,8 @@ import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import PageTransition from '@/components/ui/PageTransition'
+import { CartProvider } from '@/components/cart/CartContext'
+import CartDrawer from '@/components/cart/CartDrawer'
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -26,9 +28,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es" className={`${playfair.variable} ${dmSans.variable}`}>
       <body>
-        <Navbar />
-        <PageTransition>{children}</PageTransition>
-        <Footer />
+        <CartProvider>
+          <Navbar />
+          <PageTransition>{children}</PageTransition>
+          <Footer />
+          <CartDrawer />
+        </CartProvider>
       </body>
     </html>
   )
