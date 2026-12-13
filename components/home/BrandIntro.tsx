@@ -64,7 +64,7 @@ export default function BrandIntro() {
             </p>
           </FadeIn>
 
-          <div className="grid grid-cols-3 gap-8 pt-12 border-t border-[#1C1C1A]/10">
+          <div className="grid grid-cols-3 gap-3 sm:gap-8 pt-12 border-t border-[#1C1C1A]/10">
             {stats.map(({ value, suffix, label }) => (
               <FadeIn key={label} delay={0.5}>
                 <div>
